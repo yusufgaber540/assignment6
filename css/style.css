@@ -1,0 +1,539 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Days One', sans-serif;
+}
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.nav-link {
+    color: white;
+}
+.nav-link:hover {
+    color:#B3E01A;
+}
+
+.hero-section {
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('../images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main-title {
+    font-size: calc(1.8rem + 1.5vw);
+    font-weight: 900;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+
+.description {
+    font-size: 1.05rem;
+    color: #cccccc;
+    max-width: 550px;
+    line-height: 1.6;
+}
+
+.btn-primary-custom {
+    background-color: #ccff00;
+    color: #000;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: #b3e600;
+    color: #000;
+}
+
+.btn-secondary-custom {
+    background-color: transparent;
+    color: #ccff00;
+    border: 2px solid #ccff00;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary-custom:hover {
+    background-color: #ccff00;
+    color: black;
+}
+
+.setup-image-wrapper {
+    border: 3px solid #ccff00;
+    border-radius: 16px;
+    padding: 6px;
+}
+
+.setup-img {
+    border-radius: 10px;
+    display: block;
+}
+
+.stats-card {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background-color: #0f1115;
+    border: 1px solid #222;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    min-width: 160px;
+    z-index: 2;
+}
+
+
+.stats-card .label {
+    font-size: 10px;
+    color: #888;
+    letter-spacing: 0.5px;
+}
+
+.stats-card .number {
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.latest-games-section {
+    background-color: #0b0f14;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.games-subtitle {
+    color: #9ef01a;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.games-subtitle .line {
+    display: inline-block;
+    width: 30px;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #9ef01a);
+}
+
+.games-subtitle .line:last-child {
+    background: linear-gradient(to left, transparent, #9ef01a);
+}
+
+.games-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.game-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+}
+
+.game-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.btn-arrow {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 1px solid #222a35;
+    background-color: transparent;
+    color: #8a99ad;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-arrow:hover {
+    border-color: #9ef01a;
+    color: #9ef01a;
+    background-color: rgba(158, 240, 26, 0.05);
+}
+
+.btn-view-all {
+    border: 2px solid #9ef01a;
+    color: #9ef01a;
+    background-color: transparent;
+    padding: 10px 24px;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 8px;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-view-all:hover {
+    background-color: #9ef01a;
+    color: #000000;
+    box-shadow: 0 0 15px rgba(158, 240, 26, 0.4);
+}
+
+.game-card {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.game-card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.game-card-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.game-card-hover:hover .game-card-img {
+    transform: scale(1.05);
+}
+
+.hover-overlay {
+    background-color: rgba(220, 235, 85, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.game-card-hover:hover .hover-overlay {
+    opacity: 1;
+}
+
+.game-title {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+.hover-overlay:hover .game-title {
+    background-color: rgba(0, 38, 255, 0.05);
+}
+
+.service-card,
+.image-card{
+    background:#1a1a1a;
+    border:1px solid #163055;
+    border-radius:20px;
+    aspect-ratio:1/1;
+    overflow:hidden;
+}
+
+.icon-box{
+    width:80px;
+    height:80px;
+    background:#1b2740;
+    border-radius:15px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon-box i{
+    color:#ccff00;
+    font-size:32px;
+}
+
+.service-card h3{
+    color:white;
+    font-weight:700;
+    font-size:30px;
+    line-height:1.2;
+}
+
+.image-card img{
+    object-fit:cover;
+    transition:.4s;
+}
+
+
+.service-card:hover{
+    border-color:#ccff00;
+    transition:.4s;
+}
+.glow-line{
+    width: 450px;
+    height: 4px;
+    margin: 80px auto;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D7FF00 20%,
+        #D7FF00 80%,
+        transparent
+    );
+
+    filter: blur(1px);
+
+    box-shadow:
+        0 0 12px #D7FF00,
+        0 0 25px rgba(215,255,0,.8),
+        0 0 45px rgba(215,255,0,.5);
+}
+.logos{
+    overflow:hidden;
+}
+
+.slider{
+    overflow:hidden;
+}
+
+.track{
+    display:flex;
+    width:max-content;
+    gap:20px;
+}
+
+.track img{
+    width:110px;
+    border-radius:15px;
+}
+
+.track-left{
+    animation:leftMove 20s linear infinite;
+}
+
+.track-right{
+    animation:rightMove 20s linear infinite;
+}
+.logos {
+    background: linear-gradient(
+        45deg,
+        transparent,
+        #D7FF00 80%,
+        #D7FF00 20%,
+        transparent
+    );
+}
+.player-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.player-card img{
+    width:100%;
+    display:block;
+}
+
+.color-img{
+    position: relative;
+}
+
+.gray-img{
+    position:absolute;
+    inset:0;
+    filter: grayscale(100%);
+    clip-path: inset(0 0 0 0);
+    transition: clip-path .6s ease;
+}
+
+.player-card:hover .gray-img{
+    clip-path: inset(100% 0 0 0);
+}
+
+.contact-section {
+    background-color: #0F1624;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.info-card, .form-container {
+    background-color: #1E2939;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.text-muted-custom {
+    color: #a0aec0;
+}
+
+.info-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    background-color: #ccff00;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.community-card {
+    background: linear-gradient(135deg, #a3ff33, #33ff77);
+    border-radius: 16px;
+}
+
+.social-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+    background-color: #111;
+    color: #ccff00;
+}
+
+.custom-input {
+    background-color: #263140 !important;
+    border: 1px solid #2d3b4e !important;
+    color: #ffffff !important;
+    border-radius: 8px;
+    padding: 12px 16px;
+}
+
+.custom-input::placeholder {
+    color: #63758d;
+}
+
+.custom-input:focus {
+    box-shadow: 0 0 0 2px #ccff00 !important;
+    border-color: #ccff00 !important;
+}
+
+.custom-input option {
+    background-color: #1a222d;
+    color: #fff;
+}
+
+.custom-checkbox {
+    background-color: #fff;
+    border-color: #2d3b4e;
+}
+
+.custom-checkbox:checked {
+    background-color: blue;
+    border-color: #ccff00;
+}
+
+.btn-send {
+    background-color: #ccff00;
+    color: #000000;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-send:hover {
+    background-color: #b3e600;
+    color: #000000;
+    box-shadow: 0 0 15px rgba(204, 255, 0, 0.4);
+}
+
+.highlight-text {
+    color: #ccff00;
+}
+
+.footer-section {
+    background-color: #050709;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-brand .logo-icon {
+    color: #ccff00;
+    font-size: 1.5rem;
+}
+
+.footer-brand .brand-name {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #ccff00;
+}
+
+.brand-description {
+    color: #8492a6;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+.footer-socials a {
+    color: #a0aec0;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.footer-socials a:hover {
+    color: #ccff00;
+    text-shadow: 0 0 10px rgba(204, 255, 0, 0.6);
+}
+
+.menu-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.footer-menu li {
+    margin-bottom: 12px;
+}
+
+.footer-menu li a {
+    color: #a0aec0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-menu li a:hover {
+    color: #ffffff;
+}
+
+.footer-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.copyright-text, .policy-links a {
+    color: #64748b;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.policy-links a:hover {
+    color: #a0aec0;
+}
+
+
+@media (max-width: 576px) {
+    .stats-card {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: -30px;
+    }
+}
